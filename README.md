@@ -1,4 +1,4 @@
-﻿# Xây dựng ứng dụng quản lý cửa hàng bán vật tư nông nghiệp
+# Xây dựng ứng dụng quản lý cửa hàng bán vật tư nông nghiệp
 
 Đồ án Thực tập Cơ sở ngành — Khoa Công nghệ Thông tin, Trường Kỹ thuật và Công nghệ, Trường Đại học Trà Vinh (2026).
 
@@ -9,6 +9,13 @@
 - **Giảng viên hướng dẫn:** Nguyễn Trần Diễm Hạnh
 - **Email:** *110124228@st.tvu.edu.vn*
 - **Điện thoại:** *0336226509*
+
+## Poster giới thiệu
+<p align="center">
+  <img src="thesis/abs/poster-gioi-thieu.png" alt="Poster giới thiệu ứng dụng Quản lý cửa hàng vật tư nông nghiệp" width="75%">
+</p>
+
+Xem bản in chất lượng cao: [PDF](thesis/abs/BaoCao_DoAnCoSoNganh_LeTanDuoc_Poster_GioiThieu_60x90cm.pdf) · [PowerPoint](thesis/abs/BaoCao_DoAnCoSoNganh_LeTanDuoc_Poster_GioiThieu_60x90cm.pptx)
 
 ## Công nghệ sử dụng
 - **Ngôn ngữ & Giao diện:** C# (.NET 10.0 Windows Forms)
