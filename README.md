@@ -7,8 +7,8 @@
 - **Lớp:** DA24TTA
 - **MSSV:** 110124228
 - **Giảng viên hướng dẫn:** Nguyễn Trần Diễm Hạnh
-- **Email:** *(điền email của bạn)*
-- **Điện thoại:** *(điền số điện thoại của bạn)*
+- **Email:** *110124228@st.tvu.edu.vn*
+- **Điện thoại:** *0336226509*
 
 ## Công nghệ sử dụng
 - **Ngôn ngữ & Giao diện:** C# (.NET 10.0 Windows Forms)
